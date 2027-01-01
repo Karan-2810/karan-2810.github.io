@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Karan Veliandi | Software Engineer, Lead</title>
+<meta name="description" content="Portfolio of Karan Veliandi, a lead software engineer working with .NET, Angular and SQL Server. Explore career, skills and results.">
+<meta property="og:title" content="Karan Veliandi | Software Engineer, Lead">
+<meta property="og:description" content="Portfolio of Karan Veliandi, a lead software engineer working with .NET, Angular and SQL Server. Explore career, skills and results.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{--ink:#08262f;--deep:#0b3a47;--mid:#17616d;--coral:#ff7f5c;--peach:#ffd3a8;--night:#061a24;--cream:#fff3d6;--fg:#08262f;--cloud:#fff3d6;--far:#a5d3c8;--w0:#6fb0a5;--w1:#17616d;--hill:#9fd4cb;--reed:#0b3a47;--reed2:#114d59;--win:#0b3a47;--beam:0;--m0:#fffaea;--m1:#ffd3a8;--m2:#ff9d78;--tx:#08262f;--dl:#ff9d78;--shade:#d95f40;--paper:#fff;--rule:#b9cdd0;--bb:#08262f;--bt:#fff;--g:max(5vw,18px,calc((100vw - 1240px)/2 + 40px))}
+[data-sky=night]{--fg:#030f15;--cloud:#2b6572;--far:#1d5563;--w0:#1f5f6c;--w1:#0b3340;--hill:#184f5c;--reed:#051a23;--reed2:#082833;--win:#ffc983;--beam:.32;--m0:#3a8791;--m1:#154c5a;--m2:#061a24;--tx:#fff;--dl:#1d5663;--shade:#0e3a46;--paper:#102f3a;--rule:#2f5662;--bb:#ff7f5c;--bt:#08262f}
+*{box-sizing:border-box;min-width:0}
+.sky,.sky i{position:absolute;inset:0}.sky.sky{z-index:0;padding:0}.sky i{transition:opacity 1.2s}
+.sky i:nth-child(1){background:linear-gradient(#fb7455,#ff9d78 30%,#ffc797 58%,#ffe9c4 80%)}
+.sky i:nth-child(2){background:linear-gradient(#66bfc4,#a4dcd6 42%,#fff3d6 80%);opacity:0}
+.sky i:nth-child(3){background:linear-gradient(#061a24,#0b3140 45%,#1c5a66 78%,#3f8089);opacity:0}
+[data-sky=day] .sky i:nth-child(2),[data-sky=night] .sky i:nth-child(3){opacity:1}
+.nt{opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 0s 1.2s}.dy{transition:visibility 0s}
+[data-sky=night] .nt{opacity:1;visibility:visible;transition:opacity 1.2s}[data-sky=night] .dy{visibility:hidden;transition:visibility 0s 1.2s}
+.hero,#career,#deloitte,#earlier,footer{color:var(--tx);transition:color .8s,background-color 1.2s}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-stretch:122%;font-weight:780;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}a:focus-visible,textarea:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+svg{display:block}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border-radius:4px;background:var(--bb);color:var(--bt);font-weight:650;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+button.btn{border:0}.two{display:flex;flex-wrap:wrap;gap:12px}.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+/* resume viewer */
+dialog{width:min(900px,100vw);max-width:none;height:min(1180px,100dvh);max-height:none;margin:auto;padding:0;border:0;background:#dfe7e6;color:#08262f;overflow:hidden}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:rgba(3,15,21,.82)}
+.bar{display:flex;align-items:center;gap:10px;padding:12px clamp(14px,3vw,24px);background:#08262f;color:#fff}.bar h2{font-size:22px;margin:0 auto 0 0}.bar .btn{min-height:46px;padding:0 18px;background:#ff7f5c;color:#08262f}.bar .btn.alt{background:none;color:#fff}.bar [hidden]{display:none}
+.pages{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:clamp(10px,3vw,24px);display:grid;gap:clamp(10px,3vw,24px);align-content:start}.pages img{display:block;width:100%;height:auto;background:#fff}.pages:focus-visible{outline:3px solid #ff7f5c;outline-offset:-3px}
+body:has(dialog[open]){overflow:hidden}
+.more{display:inline-block;padding-block:10px;margin-top:14px;font-size:18px;font-weight:550;text-underline-offset:6px}
+/* sunrise */
+.hero{position:relative;height:100svh;min-height:740px;max-height:1080px;overflow:hidden}
+.hero>svg{position:absolute;inset:auto 0 0;width:100%;height:min(540px,62%);overflow:visible;pointer-events:none;will-change:transform}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding:14px var(--g) 0;position:relative;z-index:2}
+nav a{text-decoration:none;font-weight:600;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}nav a:first-child{margin-right:auto}
+.say{position:relative;z-index:2;padding:clamp(16px,4.5vh,56px) var(--g) 0}
+h1{font-size:clamp(44px,10.2vw,130px);font-weight:800;line-height:.95;margin-left:-.04em}
+.say p{font-size:clamp(18px,1.8vw,22px);line-height:1.4;margin:20px 0 24px;font-weight:550;max-width:25em}
+/* looking up */
+h2{font-size:clamp(34px,5vw,68px);margin-bottom:22px}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.pad{padding:clamp(56px,8vw,116px) var(--g)}.lead{font-size:clamp(18px,1.6vw,21px);max-width:36em}
+#about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--deep);color:#fff}
+#about>div{padding:clamp(48px,7vw,100px) clamp(18px,4vw,60px) clamp(48px,7vw,100px) var(--g);align-self:center}
+#about>svg{width:100%;height:100%;min-height:400px}
+dd{margin:0}#about dl{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;margin:40px 0 0}
+#about dt{font-weight:500;font-size:16px}#about dd{font-size:clamp(34px,4vw,54px);font-weight:780;font-stretch:122%;line-height:1;letter-spacing:-.02em;color:var(--peach);margin-bottom:8px}#about dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+/* career line */
+#career>:not(.sky,#rail){position:relative;z-index:1}#career{position:relative;padding:clamp(56px,7vw,100px) var(--g) 440px;overflow:hidden}
+.line{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;margin:26px 0 34px}
+.line::before{content:"";position:absolute;left:10%;right:10%;top:17px;height:6px;background:currentColor}
+.line button{position:relative;background:none;border:0;padding:0 4px;min-height:76px;font-weight:600;font-size:16px;line-height:1.25;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.line i{width:26px;height:26px;margin-top:7px;border-radius:50%;background:#fff;border:6px solid var(--tx);transition:background .3s,transform .3s}
+.line button:hover i{transform:scale(1.15)}[data-sky=night] .line i{background:#0b3a47}.line [aria-pressed=true] i,[data-sky=night] .line [aria-pressed=true] i{background:var(--coral);transform:scale(1.35)}
+.stop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:18px 48px;align-items:start;min-height:190px;position:relative;z-index:1}
+.stop h3{font-size:clamp(26px,3.2vw,44px)}.stop p{font-size:18px}.stop b{display:block;font-size:19px;margin-top:10px}
+.go{display:flex;gap:10px}.go button,.run{min-height:50px;padding:0 20px;border:0;border-radius:4px;background:var(--bb);color:var(--bt);font-weight:650}.go button:hover{text-decoration:underline;text-underline-offset:4px}.go button:disabled{opacity:.35;cursor:default}
+#rail{position:absolute;inset:auto 0 0;left:0;width:100%;height:400px;overflow:visible}
+#rail text{font:700 25px Archivo,Arial,sans-serif;font-stretch:115%;text-anchor:middle}
+.pan{transition:transform 2.2s cubic-bezier(.6,0,.2,1)}
+/* building */
+#deloitte{background:var(--dl)}.bld{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;margin-top:72px}
+.bld svg{width:100%;height:auto;max-height:760px;overflow:visible}
+.fl{cursor:pointer}.fl .bg{fill:#17616d;transition:fill .4s}.fl .in{opacity:.42;transition:opacity .4s}.fl:hover .in{opacity:.75}.fl.on .bg{fill:#fff3d6}.fl.on .in{opacity:1}
+#lift{transition:transform 1s cubic-bezier(.6,0,.2,1)}
+.floors{display:grid;border-top:3px solid}
+.floors button{display:flex;justify-content:space-between;gap:16px;align-items:center;text-align:left;background:none;border:0;border-bottom:3px solid;min-height:62px;padding:8px 0;font-size:clamp(19px,2vw,25px);font-weight:700;font-stretch:112%;transition:padding .25s}
+.floors button span{font-size:16px;font-weight:550;font-stretch:100%;text-align:right}.floors button:hover{padding-left:10px}
+.floors ul{margin:0;padding:2px 0 20px 20px;border-bottom:3px solid;font-size:18px}.floors ul[hidden]{display:none}.floors li+li{margin-top:10px}
+.floors [aria-expanded=true]{border-bottom:0}
+/* race */
+#results{background:var(--deep);color:#fff}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:34px 0 0}
+.pick button{display:flex;flex-direction:column;justify-content:flex-start;text-align:left;background:var(--mid);border:0;color:#fff;padding:22px clamp(12px,2.4vw,30px);font-size:17px;line-height:1.35;transition:background .3s}
+.pick strong{display:block;font-size:clamp(34px,6vw,84px);font-stretch:122%;font-weight:800;line-height:1;letter-spacing:-.03em;margin-bottom:8px}
+.pick button:hover{background:#1f7380}.pick button[aria-pressed=true]{background:var(--coral);color:var(--ink)}
+.road{background:var(--ink);padding:8px clamp(14px,3vw,36px) 14px}
+.lane{position:relative;height:128px;border-bottom:4px dashed #5c9a9b}.lane:last-child{border:0}
+.lane span{position:absolute;top:12px;left:0;font-size:16px;font-weight:600}
+.lane svg{position:absolute;bottom:8px;left:calc(var(--p)*(100% - clamp(84px,12vw,136px)));width:clamp(84px,12vw,136px)}
+.lane::after{content:"";position:absolute;right:0;top:0;bottom:0;width:12px;background:repeating-conic-gradient(#fff 0 25%,#08262f 0 50%) 0 0/12px 12px}
+.foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:24px}.pad .run{background:var(--coral);color:var(--ink)}.pad .run:hover{background:var(--peach)}
+/* earlier */
+#earlier{background:var(--paper)}.jobs{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px clamp(32px,6vw,90px);margin-top:36px}
+.jobs h3{font-size:clamp(28px,3.2vw,42px)}.jobs p{font-weight:600;margin:10px 0 18px}.jobs ul{list-style:none;margin:0;padding:0;border-top:3px solid}
+.jobs li{padding:13px 0;border-bottom:1px solid var(--rule)}.jobs li b{background:var(--peach);color:var(--ink);padding:1px 5px;font-weight:700}
+/* skills board */
+#skills{background:var(--night);color:#fff}
+.board{background:#0b2a35;border:10px solid #12404d;border-radius:10px;padding:6px clamp(14px,2.6vw,34px);box-shadow:0 18px 0 #030f15}
+.board div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:4px 28px;padding:18px 0;border-bottom:2px solid #030f15;align-items:baseline}.board div:last-child{border:0}
+.board h3{font-size:clamp(18px,1.8vw,23px);color:var(--peach);line-height:1.2;letter-spacing:0}
+.board p{display:flex;flex-wrap:wrap;gap:8px}.board span{background:#030f15;border-radius:4px;padding:6px 12px;font-weight:600;font-size:17px;background-image:linear-gradient(transparent 49%,#0b2a35 49% 52%,transparent 52%)}
+#skills .run{margin-top:44px}
+/* night */
+footer{position:relative;height:min(860px,110svh);min-height:720px;overflow:hidden}
+footer>div{position:relative;z-index:1;padding:clamp(56px,8vw,110px) var(--g) 0}
+footer h2{font-size:clamp(40px,7.4vw,100px);margin-bottom:28px}
+
+footer>svg{position:absolute;inset:auto 0 0;width:100%;height:min(500px,60%);overflow:visible;pointer-events:none}
+.em{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:18px;font-size:clamp(18px,2vw,22px);font-weight:600}.em a{padding-block:10px;text-underline-offset:6px}.em button{min-height:44px;padding:0 16px;background:none;border:2px solid;border-radius:4px;font-size:16px;font-weight:600}.em button:hover{text-decoration:underline}
+#sunp,#moonp,#glint{transition:transform .35s ease-out,opacity .8s}
+/* motion */
+#sun,#moon{animation:rise 2.6s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{transform:translateY(190px)}}
+.sail{animation:sail 80s linear infinite alternate}@keyframes sail{to{transform:translateX(460px)}}
+.fly{animation:fly 60s linear infinite}@keyframes fly{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
+.tw{animation:tw 5s ease-in-out infinite alternate}@keyframes tw{40%{opacity:1}to{opacity:.1}}
+.dash{animation:dash 1.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-36}}
+.off *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:760px){
+nav{column-gap:18px}nav a{order:2}nav a:first-child{order:0;flex:1 0 calc(100% - 100px)}nav a:last-child{order:1}nav a:not(:first-child){font-size:15px}
+.hero>svg{height:380px}
+#about,.bld,.jobs{grid-template-columns:minmax(0,1fr)}#about>div{padding-right:var(--g)}
+#career{padding-bottom:365px}#rail{height:330px}.stop{grid-template-columns:minmax(0,1fr);align-content:start;min-height:330px}.line button{font-size:13px;padding:0 1px}
+.board div{grid-template-columns:minmax(0,1fr);gap:10px}.pick button{font-size:15px;padding:16px 10px}.lane{height:104px}
+}
+@media(max-width:560px){.two{gap:8px}.two .btn{padding:0 clamp(11px,4.2vw,17px);font-size:clamp(15px,4.1vw,16px)}.pages{padding:8px;gap:8px}.pages img{aspect-ratio:1038/1815;object-fit:cover}h1{font-size:17vw}footer{height:680px;min-height:0}footer>svg{height:360px}}
+</style></head><body>
+<header class="hero" id="top"><div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<svg id="L0" viewBox="-480 0 2400 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<svg id="L1" viewBox="-480 0 2400 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Manhattan skyline across the Hudson River, with a ferry on the water"></svg>
+<svg id="L2" viewBox="-480 0 2400 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<nav><a href="#top">Karan Veliandi</a><a href="#career">Career</a><a href="#deloitte">Deloitte</a><a href="#results">Results</a><a href="#earlier">Earlier work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="say"><h1>Karan Veliandi</h1><p>Software Engineer, Lead at Deloitte Tax LLP. I design and build enterprise applications with .NET, Angular and SQL Server.</p><div class="two"><a class="btn" href="https://www.linkedin.com/in/karanveliandi/">Connect on LinkedIn</a><button class="btn alt" data-cv>View resume</button></div></div>
+</header>
+<main>
+<section id="about"><div><h2>Full stack, from the schema to the screen</h2><p class="lead">I architect secure, high-availability systems, tune the APIs and databases behind them, and lead cross-functional Agile teams. My work runs in production for thousands of users.</p>
+<dl><div><dt>years building enterprise software</dt><dd>8+</dd></div><div><dt>internal users supported at Sony Music</dt><dd>5,000+</dd></div><div><dt>records a day through SQL I tuned</dt><dd>1M+</dd></div><div><dt>complex stored procedures optimized</dt><dd>60+</dd></div></dl></div>
+<svg id="up" viewBox="0 0 800 780" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Looking straight up between skyscrapers at the sky"></svg></section>
+<section id="career"><div class="sky" aria-hidden="true"><i></i><i></i><i></i></div><h2>Five stops so far</h2><p class="lead">Pick a stop and the train takes you there.</p>
+<div class="line" id="line"></div><div class="stop" aria-live="polite"><div><h3 id="role"></h3><b id="org"></b></div><p id="what"></p><div class="go"><button id="prev">Previous</button><button id="next">Next stop</button></div></div>
+<svg id="rail" viewBox="-1200 0 2400 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A train on a bridge, stopping at each place in the career"></svg></section>
+<section id="deloitte" class="pad"><h2>Inside the tax application at Deloitte</h2><p class="lead">Since November 2021 I have led the end-to-end architecture of a scalable enterprise tax application that handles high-volume, real-time transactions. Open a floor to see my part in it.</p>
+<div class="bld"><svg id="tower" viewBox="0 0 540 690" role="img" aria-label="Cutaway building with five floors: front end, APIs, database, delivery and team"></svg><div class="floors" id="floors"></div></div></section>
+<section id="results" class="pad"><h2>What faster looks like</h2><p class="lead">Three results where I cut the time something takes. Choose one and watch the old and new versions race.</p>
+<div class="pick" id="pick"></div><div class="road"><div class="lane" id="la"><span>After</span></div><div class="lane" id="lb"><span>Before</span></div></div>
+<div class="foot"><button class="run" id="run">Race again</button></div></section>
+<section id="earlier" class="pad"><h2>Earlier work</h2><div class="jobs">
+<article><h3>Sony Music Inc</h3><p>Software Engineer, Rutherford, NJ. November 2018 to November 2021</p><ul>
+<li>Engineered and optimized 60+ complex stored procedures over 1M+ records a day, cutting execution time by <b>30%</b> and improving reporting SLAs.</li>
+<li>Designed a metadata-driven framework that automated multi-region sales revenue reports, saving <b>10–15 hours</b> of manual work a week.</li>
+<li>Led indexing, execution plan and query refactoring work that improved overall system response time by <b>20%</b>.</li>
+<li>Built automated data validation with SQL scripts and scheduled cron jobs, reducing production defects by <b>25%</b>.</li>
+<li>Gave L2/L3 production support for applications with <b>5,000+</b> internal users, with root cause analysis and permanent fixes.</li>
+<li>Turned reporting requirements from product owners and stakeholders into scalable database solutions for executive decisions.</li>
+<li>Mentored <b>3+</b> junior developers on database optimization and code review.</li>
+<li>Contributed to sprint planning and estimation, making delivery more predictable and on time.</li></ul></article>
+<article><h3>Exultancy Inc</h3><p>Software Engineer, Princeton, NJ. October 2017 to November 2018</p><ul>
+<li>Built automated reporting dashboards and analytics workflows that improved reporting efficiency by <b>25%</b>.</li>
+<li>Developed complex stored procedures, views and data models for reporting systems used across several business units.</li>
+<li>Designed database schemas with referential integrity and performance-optimized indexing.</li>
+<li>Ran advanced T-SQL analysis across source systems for data migration and business intelligence.</li>
+<li>Carried out backend validation and regression testing, reducing data integrity issues in production.</li>
+<li>Automated Excel-based analytics to streamline client reporting and cut manual processing.</li>
+<li>Took part in requirements gathering, technical design and solution documentation.</li></ul></article></div></section>
+<section id="skills" class="pad"><h2>Skills</h2><div class="board" id="board"></div><button class="run" id="flip">Flip the board</button></section>
+</main>
+<footer id="contact"><div class="sky" aria-hidden="true"><i></i><i></i><i></i></div><div><h2>Let’s build something</h2><div class="two"><a class="btn" href="https://www.linkedin.com/in/karanveliandi/">linkedin.com/in/karanveliandi</a><button class="btn alt" data-cv>View resume</button></div><p class="em"><a href="mailto:karan.v2810@gmail.com">karan.v2810@gmail.com</a><button id="copy">Copy email</button></p></div>
+<svg id="N" viewBox="-480 0 2400 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The same skyline seen again"></svg></footer>
+<dialog id="cv" aria-labelledby="cvt"><div class="bar"><h2 id="cvt">Resume</h2><a class="btn" id="dl" href="Karan-Veliandi-Resume.pdf" download>Download</a><button class="btn alt" id="shut">Close</button></div>
+<div class="pages" tabindex="0" role="region" aria-label="Resume pages"><img src="resume-1.webp" width="1403" height="1815" loading="lazy" alt="Resume page 1: summary, Deloitte Tax LLP experience and the start of Sony Music experience. The same content is written out on this page."><img src="resume-2.webp" width="1403" height="1815" loading="lazy" alt="Resume page 2: the rest of Sony Music, Exultancy, technical skills and education. The same content is written out on this page."></div></dialog>
+<script>{
+const $=i=>document.getElementById(i);let seed=11;const r=()=>(seed=seed*16807%2147483647)/2147483647;let sd=5;const v=()=>(sd=sd*16807%2147483647)/2147483647;
+const R=(x,y,w,h,f,e='')=>`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${f}" ${e}/>`;
+const P=(d,f,e='')=>`<path d="${d}" fill="${f}" ${e}/>`;
+const lg=(id,...s)=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">${s.map(([o,c])=>`<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+/* skyline, drawn once by day and once by night */
+const city=(k,c,night)=>{seed=11;sd=5;let o='';
+ const row=(lo,hi,w0,w1,f)=>{let x=-490;while(x<1930){const w=w0+r()*(w1-w0),h=lo+r()*(hi-lo);o+=R(x,430-h,w+1,h,f);if(r()>.7)o+=R(x+w*.3,418-h,w*.3,13,f);x+=w}};
+ const win=(x,y,w,y1,p,a=11,b=15)=>{for(let i=x;i<x+w-5;i+=a)for(let j=y;j<y1-8;j+=b)if(v()<p)o+=R(i,j,5,7,v()>.85?'#fff3d6':'#ffc983',`opacity="${(.5+v()*.5).toFixed(2)}"${night&&v()>.965?' class="tw" style="animation-delay:-'+(v()*9).toFixed(1)+'s"':''}`)};
+ row(80,185,26,60,c.far);row(60,140,34,74,c.mid);
+ const t=c.tall,s=c.tallS;
+ o+=P('M710 430V210h12v-40h10v-28h8v-20h4V70h4v52h4v20h8v28h10v40h12v220z',t)+P('M752 70v52h4v20h8v28h10v40h12v220h-34V70z',s);
+ win(716,222,64,430,night?.7:.18,9,13);
+ o+=P('M1020 430V235h10v-35q18-10 22-80h3q4 70 22 80v35h10v195z',t)+P('M1054 120q5 70 23 80v35h10v195h-33z',s)+P('M1036 200q14-10 18-46 4 36 18 46z',night?'#ffc983':c.lite);
+ win(1026,246,56,430,night?.7:.18,9,13);
+ o+=P('M420 430V196l34-22v256z',t)+P('M454 174v256h26V188z',s);win(426,206,48,430,night?.65:.15,10,13);
+ o+=P('M-190 430V170h16v-18h30v18h16v260z',t)+R(-146,170,18,260,s);win(-184,182,52,430,night?.6:.15,10,13);
+ o+=P('M1520 430V205l54-34v259z',t)+P('M1552 185l22-14v259h-22z',s);win(1526,218,44,430,night?.6:.15,10,13);
+ let x=-490;while(x<1930){const w=46+r()*54,h=(x>120&&x<420)||x>1380?80+r()*110:42+r()*95,y=430-h,q=r();
+  if(q>.72){o+=R(x+w*.2,y-22,w*.46,23,c.roof)}else if(q>.5){o+=P(`M${x+w*.3} ${y}v-9m0-13l10-9 10 9v13h-20zM${x+w*.3+2} ${y}v-10h3v10zM${x+w*.3+15} ${y}v-10h3v10z`,c.side)}
+  o+=R(x,y,w+1,h,`url(#b${k})`)+R(x+w*.7,y,w*.3+1,h,c.side)+R(x,y,w*.7,3,c.lite,'opacity=".8"');win(x+8,y+13,w*.7-10,424,night?.72:.42,12,16);x+=w}
+ o+=`<g transform="translate(935)">`+P('M286 430V190l22-58h44l22 58v240z',c.wtc)+P('M308 132l22 298h44V190l-22-58z',c.wtcS)+P('M308 132l-22 298h44z',c.lite)+P('M327 132l3-92 3 92z',c.side)+(night?'<circle class="tw" cx="330" cy="42" r="5" fill="#ff7f5c"/>':'')+'</g>';
+ return `<defs>${lg('b'+k,[0,c.b0],[1,c.b1])}${lg('w'+k,...c.water)}</defs><g id="c${k}">${o}</g>`+R(-480,429,2400,140,`url(#w${k})`)+`<use href="#c${k}" transform="translate(0,559) scale(1,-.3)" opacity="${night?.32:.16}"/>`};
+const boat=`<g class="sail">${P('M392 472h150l-14 24H412z','#fff')+P('M400 482h135l-7 14H412z','#ff7f5c')+R(420,452,92,20,'#ffe9cf')+R(452,436,36,16,'#fff')+R(470,424,10,12,'#ff7f5c')+R(428,458,76,7,'#0b3a47')+R(330,497,220,3,'#fff3d6','opacity=".7"')}</g>`;
+const cloud=(x,y,s,o)=>P(`M0 40q6-18 30-16 14-28 48-20 22-14 44 6 34-6 42 14 26 0 32 16z`,'var(--cloud)',`style="transition:fill 1.2s" transform="translate(${x} ${y}) scale(${s})" opacity="${o}"`);
+/* sunrise */
+const stars=(n,y0,h)=>{let o='';for(let i=0;i<n;i++)o+=`<circle cx="${(-480+r()*2400).toFixed(0)}" cy="${(y0+r()*h).toFixed(0)}" r="${(.8+r()*1.6).toFixed(1)}" fill="#fff" opacity="${(.3+r()*.7).toFixed(2)}"${r()>.85?' class="tw"':''}/>`;return o};
+const moon='<circle r="92" fill="#fff3d6" opacity=".1"/><circle r="58" fill="#fff3d6"/><circle cx="-16" cy="-12" r="11" fill="#ffe0b0"/><circle cx="18" cy="14" r="16" fill="#ffe0b0"/><circle cx="-14" cy="26" r="7" fill="#ffe0b0"/>';
+const sun='<circle r="215" fill="#fff3d6" opacity=".22"/><circle r="158" fill="#fff3d6" opacity=".4"/><circle r="108" fill="#fffaea"/>';
+$('L0').innerHTML=`<g class="nt">${stars(150,-420,760)}</g><g id="sunp"><g id="sun">${sun}</g></g><g id="moonp"><g id="moon">${moon}</g></g>`+cloud(1190,70,1.2,.75)+cloud(1420,150,.9,.6)+cloud(-330,190,1.1,.6)+cloud(480,200,.8,.55);
+let gl='';for(let i=0;i<60;i++){const y=434+r()*92,k=(y-430)/92,w=18+r()*64*(1+k);gl+=R(-w/2+(r()-.5)*190*(.6+k),y,w,2.6,'#fff3d6',`rx="1.3" opacity="${(.95-k*.45).toFixed(2)}"`)}
+const dayC=city('d',{far:'#f0a585',mid:'#7fb0a8',tall:'#549596',tallS:'#3a7c82',lite:'#a5d3c8',roof:'#12505c',side:'#0b3a47',b0:'#2f8089',b1:'#114d59',wtc:'#2f7f88',wtcS:'#17616d',water:[[0,'#f4a07e'],[.25,'#4b8f95'],[1,'#0b3a47']]});
+let nb=city('n',{far:'#1f5b67',mid:'#14485a',tall:'#0f3f4f',tallS:'#0a3040',lite:'#3c8791',roof:'#082833',side:'#051a23',b0:'#0c3542',b1:'#082630',wtc:'#124555',wtcS:'#0a3040',water:[[0,'#d9826a'],[.1,'#2f7481'],[1,'#154654']]},1);
+for(let i=0;i<90;i++){const x=-480+r()*2400;nb+=R(x,434+r()*20,3,20+r()*70,r()>.8?'#ff7f5c':'#ffc983',`opacity="${(.15+r()*.4).toFixed(2)}"`)}
+$('L1').innerHTML=`<g class="dy"><g id="cityD">${dayC}</g></g><g class="nt"><g id="cityN">${nb}</g></g><g id="glint">${gl}</g>`+boat;
+const birds=[[0,0],[34,12],[62,-6],[92,16],[128,4]].map(([x,y])=>`<path d="M${x} ${y}q7-9 13 0q6-9 13 0" fill="none" stroke="var(--fg)" stroke-width="3" stroke-linecap="round"/>`).join('');
+let f=`<g class="fly"><g transform="translate(560 140) scale(.8)">${birds}</g></g>`+R(-520,532,2480,90,'var(--fg)')+R(-520,494,2480,4,'var(--fg)');
+for(let x=-515;x<1960;x+=15)f+=R(x,496,2,38,'var(--fg)');for(let x=-515;x<1960;x+=120)f+=R(x-2,490,6,44,'var(--fg)');
+for(const x of[-240,300,1190,1660])f+=R(x-2.5,372,5,162,'var(--fg)')+R(x-6,512,12,22,'var(--fg)')+P(`M${x-13} 352h26l-5 22h-16z`,'#fff3d6')+`<g class="nt"><circle cx="${x}" cy="363" r="52" fill="#ffc983" opacity=".16"/><circle cx="${x}" cy="363" r="26" fill="#ffc983" opacity=".3"/></g>`+P(`M${x-17} 352l17-13 17 13z`,'var(--fg)');
+/* person at the rail */
+f+=`<g transform="translate(848 424)">${P('M14 20a11 12 0 1 0 22 0a11 12 0 1 0-22 0','var(--fg)')+P('M12 34q13-6 27 0 8 6 8 22l-2 24h-8l2 40h-10l-4-36-4 36H11l1-40H5L3 56q0-16 9-22z','var(--fg)')+P('M34 34q12 4 13 22l-2 18-7 0z','#ff7f5c')+P('M44 74h20v18H44z','var(--fg)')+P('M49 74q5-9 10 0','none','stroke="var(--fg)" stroke-width="3"')}</g>`;
+/* trees */
+for(const[x,s]of[[-420,1.1],[1352,1],[1830,1.2]])f+=`<g transform="translate(${x} 532) scale(${s})">${P('M-4 0l2-70h5l3 70z','var(--fg)')+P('M-52-78q-10-34 24-40 8-34 40-26 34-4 36 28 26 16 6 42-24 18-50 8-34 12-56-12z','#0b3a47')+P('M-40-96q-2-20 24-26 10-22 30-18-26 10-24 28-20 0-30 16z','#17616d')}</g>`;
+$('L2').innerHTML=f;
+/* foot of the page: the same two skylines, reused */
+$('N').innerHTML=`<g class="dy"><g transform="translate(1180 20)">${sun}</g>${cloud(560,-60,1.2,.8)}${cloud(1500,-120,1,.7)}<use href="#cityD"/></g><g class="nt">${stars(120,-330,520)}<g transform="translate(1180 -110)">${moon}</g><use href="#cityN"/></g>`;
+/* looking up: every wall runs to one vanishing point */
+const V=[400,370],pt=([x,y],k)=>[(V[0]+(x-V[0])*k).toFixed(1),(V[1]+(y-V[1])*k).toFixed(1)].join(' ');
+const wall=(a,b,t,c,w)=>{let o=P(`M${pt(a,1)}L${pt(b,1)}L${pt(b,t)}L${pt(a,t)}z`,c);const L=(u)=>[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u];
+ for(let k=.965;k>t*1.06;k*=.925){for(let u=.05;u<.93;u+=.15)o+=P(`M${pt(L(u),k)}L${pt(L(u+.1),k)}L${pt(L(u+.1),k*.955)}L${pt(L(u),k*.955)}z`,r()>.82?'#fff3d6':w)}
+ return o};
+let u=`<defs><radialGradient id="mo" gradientUnits="userSpaceOnUse" cx="400" cy="370" r="430"><stop stop-color="var(--m0)"/><stop offset=".45" stop-color="var(--m1)"/><stop offset="1" stop-color="var(--m2)"/></radialGradient></defs>`+R(-600,-200,2200,1200,'url(#mo)')+cloud(330,300,.8,.9)+cloud(440,440,.6,.8);
+u+=wall([90,-40],[330,-40],.42,'#17616d','#0b3a47')+wall([330,-40],[330,-240],.42,'#0b3a47','#08262f')
+ +wall([350,-20],[640,-20],.6,'#ff7f5c','#d95f40')
+ +wall([830,-60],[830,330],.36,'#2f7f88','#17616d')+wall([660,-60],[830,-60],.36,'#0b3a47','#17616d')
+ +wall([860,350],[860,840],.52,'#ff9d78','#d95f40')
+ +wall([440,830],[850,830],.4,'#0b3a47','#17616d')+wall([440,830],[440,1100],.4,'#08262f','#0b3a47')
+ +wall([60,820],[420,820],.58,'#5c9a9b','#2f7f88')
+ +wall([0,-100],[0,900],.3,'#114d59','#2f7f88');
+$('up').innerHTML=u;
+/* career line: the train stays centred and the world pans */
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,W=1000;
+const stops=[
+['2011','Mumbai','BS, Information Technology','University of Mumbai, India','August 2011 to May 2015. GPA 3.4.'],
+['2016','Newark','MS, Business & Information Systems','New Jersey Institute of Technology','September 2016 to December 2017. GPA 3.5.'],
+['2017','Princeton','Software Engineer','Exultancy Inc, Princeton, NJ','October 2017 to November 2018. SQL, data models and reporting dashboards used across several business units.'],
+['2018','Rutherford','Software Engineer','Sony Music Inc, Rutherford, NJ','November 2018 to November 2021. High-volume databases and automated revenue reporting across regions.'],
+['2021','Jersey City','Software Engineer, Lead','Deloitte Tax LLP, Jersey City, NJ','November 2021 to today. Architecture, APIs, front end and delivery for an enterprise tax application.']];
+const I='#08262f',D='#0b3a47',T='#17616d',C='#ff7f5c',K='#fff3d6';
+const marks=[
+ ()=>R(-120,60,240,137,'#ffc797')+R(60,60,60,137,'#e58a6c')+R(-134,48,268,16,'#ffd3a8')+P('M-40 197v-62a40 44 0 0 1 80 0v62z',D)+P('M-100 197v-44a16 20 0 0 1 32 0v44zM68 197v-44a16 20 0 0 1 32 0v44z',D)+[-108,-48,36,96].map(x=>R(x,22,14,30,'#ffc797')+P(`M${x-4} 24q11-26 22 0z`,C)).join('')+[-230,215].map(x=>P(`M${x} 197q10-60 2-120h8q8 60 2 120z`,I)+P(`M${x+4} 80q-50-30-62 14 30-22 62-8-30 10-34 38 20-22 38-28 26 4 38 32 0-30-32-42 34-10 60 12-12-44-74-18z`,T)).join(''),
+ ()=>R(-170,84,340,113,'#e58a6c')+R(90,84,80,113,'#d95f40')+P('M-184 86L0 30 184 86z',K)+P('M0 30L184 86H90z','#ffd3a8')+[-150,-104,-58,-12,34,80,126].map(x=>R(x,92,18,105,K)+R(x+12,92,6,105,'#ffd3a8')).join('')+P('M-10 30V-4h4v6h34v18h-34v10z',I)+'<circle cx="0" cy="66" r="11" fill="#0b3a47"/>',
+ ()=>R(-150,100,300,97,'#5c9a9b')+R(-40,22,80,175,'#7fb0a8')+R(14,22,26,175,'#5c9a9b')+[-40,-22,-4,14,30].map(x=>R(x,10,10,14,'#7fb0a8')).join('')+P('M-18 197v-40q18-26 36 0v40z',I)+P('M-10 96V66q10-18 20 0v30z',D)+[-128,-94,-66,58,88,120].map(x=>P(`M${x} 160v-28q8-14 16 0v28z`,D)).join('')+[-215,210].map(x=>R(x-4,150,8,47,I)+`<circle cx="${x}" cy="126" r="42" fill="#17616d"/><circle cx="${x-10}" cy="116" r="26" fill="#2f7f88"/>`).join(''),
+ ()=>R(-170,70,340,127,D)+R(100,70,70,127,I)+[-150,-110,-70,44,120].map(x=>R(x,140,24,30,'#ffc983')).join('')+'<circle cx="0" cy="84" r="72" fill="#08262f"/><circle cx="0" cy="84" r="58" fill="none" stroke="#17616d" stroke-width="2"/><circle cx="0" cy="84" r="46" fill="none" stroke="#17616d" stroke-width="2"/><circle cx="0" cy="84" r="26" fill="#ff7f5c"/><circle cx="0" cy="84" r="5" fill="#fff3d6"/>'+P('M112 60V14l44-10v44a13 10 0 1 1-6-8V18l-32 8v40a13 10 0 1 1-6-8z',C),
+ ()=>[[-190,70,64,T],[-120,20,74,'#2f7f88'],[-40,50,60,D],[26,-8,80,T],[112,60,70,'#2f7f88']].map(([x,y,w,c])=>R(x,y,w,197-y,c)+R(x+w*.7,y,w*.3,197-y,I)+Array.from({length:Math.floor((190-y)/17)},(_,j)=>[0,1,2].map(i=>r()>.35?R(x+8+i*12,y+12+j*17,7,9,'#ffc983'):'').join('')).join('')).join('')+'<circle cx="-83" cy="4" r="25" fill="#fff"/><circle cx="-83" cy="4" r="25" fill="none" stroke="#08262f" stroke-width="5"/>'+P('M-83 4v-15M-83 4l11 6','none','stroke="#08262f" stroke-width="4" stroke-linecap="round"')];
+const X0=-1300,X1=4*W+1300;
+let far=cloud(-420,70,1,.9)+cloud(420,95,.8,.8)+cloud(980,60,1,.9)+cloud(1560,85,.9,.8);
+for(let x=-1300;x<2700;){const w=24+r()*46,h=14+r()*r()*90;far+=R(x,262-h,w+1,h,'var(--far)');x+=w}
+let m=`<defs>${lg('ma',[0,'var(--w0)'],[1,'var(--w1)'])}</defs><g class="pan" id="far">${far}</g>`+R(-2400,262,4800,150,'url(#ma)')+P('M-2400 330q260 16 560 4 420-18 720 6t1120-8 1200 6 1200-4v80H-2400z','var(--hill)','opacity=".5"')+'<g class="pan" id="wld">';
+stops.forEach((q,i)=>{m+=`<g transform="translate(${i*W} 0)">${marks[i]()}</g>`});
+m+=R(X0,197,X1-X0,14,I)+R(X0,211,X1-X0,5,T);
+for(let x=X0;x<X1;x+=240)m+=P(`M${x} 216L${x+60} 262L${x+120} 216L${x+180} 262L${x+240} 216`,'none','stroke="#08262f" stroke-width="6"')+R(x,260,240,7,I)+R(x-13,262,26,140,D)+R(x+3,262,10,140,I)+R(x-20,258,40,10,I);
+stops.forEach((q,i)=>{m+=`<g transform="translate(${i*W} 222)">${R(-142,0,284,52,'#fff')+R(-142,46,284,8,C)}<text y="33" fill="#08262f">${q[1]}, ${q[0]}</text></g>`});
+for(let x=X0;x<X1;x+=9){const h=20+r()*42+16*Math.sin(x/90);m+=`<path d="M${x} 404q${(r()*8-2).toFixed(1)}-${(h/2).toFixed(0)} ${(r()*14-3).toFixed(1)}-${h.toFixed(0)}" fill="none" stroke="${r()>.5?'var(--reed)':'var(--reed2)'}" stroke-width="3.5" stroke-linecap="round"/>`}
+const car=(x,e)=>`<g transform="translate(${x} 128)">${P(e?'M0 0h196q34 4 42 44v14H0z':'M0 0h238v58H0z','#fff')+P(e?'M0 34h235l3 10v4H0z':'M0 34h238v14H0z',C)+R(0,-5,196,6,T)+[14,48,82,116,150].map(i=>R(i,9,26,18,'var(--win)')).join('')+(e?P('M186 9h16q14 4 19 18h-35z','var(--win)')+P('M234 42L760 4V74z','#fff3d6','style="opacity:var(--beam)"')+'<circle cx="228" cy="42" r="4" fill="#fff3d6"/>':R(186,8,24,50,'#e6efe9')+R(191,12,14,16,'var(--win)'))+[30,58,170,198].map(i=>`<circle cx="${i}" cy="62" r="8" fill="#08262f"/>`).join('')}</g>`;
+m+=`</g><g>${[-608,-364].map(x=>car(x)).join('')+car(-120,1)}</g>`;
+$('rail').innerHTML=m;
+$('line').innerHTML=stops.map((q,i)=>`<button id="s${i}"><i></i><span>${q[1]}<br>${q[0]}</span></button>`).join('');
+let at=4;const go=i=>{at=i;const q=stops[i];stops.forEach((_,k)=>$('s'+k).setAttribute('aria-pressed',k===i));
+ $('role').textContent=q[2];$('org').textContent=q[3];$('what').textContent=q[4];$('prev').disabled=i===0;$('next').disabled=i===4;
+ $('wld').style.transform=`translateX(${-i*W}px)`;$('far').style.transform=`translateX(${-i*W*.22}px)`};
+stops.forEach((_,i)=>$('s'+i).onclick=()=>go(i));$('prev').onclick=()=>go(Math.max(0,at-1));$('next').onclick=()=>go(Math.min(4,at+1));
+$('line').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(Math.min(4,Math.max(0,at+d)));$('s'+at).focus()}});go(4);
+/* cutaway building */
+const man=(x,y,c)=>`<g transform="translate(${x} ${y})"><circle cx="0" cy="-46" r="9" fill="${I}"/>${P('M-11 0v-22q0-13 11-13t11 13v22z',c)}</g>`;
+const fl=[
+['Front end','Angular 20',['Built a modular Angular architecture from reusable components, improving responsiveness and cutting page load time by 25%.'],
+ [0,1,2].map(i=>R(40+i*112,26,92,58,I)+R(45+i*112,31,82,48,'#fff')+R(45+i*112,31,82,10,C)+R(50+i*112,46,i===1?72:30,28,T)+(i===1?'':R(85+i*112,46,37,12,'#ffc983')+R(85+i*112,62,37,12,'#7fb0a8'))+R(82+i*112,84,8,14,I)+R(66+i*112,97,40,5,I)).join('')],
+['APIs and middleware','.NET 10',['Architected secure, high-performance RESTful APIs and middleware, improving throughput and reliability under peak loads.'],
+ P('M50 34H150V64H250V34H350M50 78H150M250 78H350','none',`stroke="${I}" stroke-width="7"`)+`<path class="dash" d="M50 34H150V64H250V34H350" fill="none" stroke="${C}" stroke-width="4" stroke-dasharray="8 28" />`+[[50,34],[50,78],[350,34],[350,78]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="13" fill="${T}" stroke="${I}" stroke-width="4"/>`).join('')+R(148,28,104,66,I)+R(156,36,88,50,C)+[0,1,2].map(i=>R(164,43+i*14,46,7,I)+`<circle cx="230" cy="${46+i*14}" r="4" fill="${K}"/>`).join('')],
+['Database','SQL Server 2022',['Designed and tuned the schema, indexing strategy and complex queries, improving overall application performance by 30%.','Used execution plan analysis to reduce query latency and make transactions more efficient.'],
+ [0,1,2,3].map(i=>{const x=44+i*86;return P(`M${x} 32v62q32 16 64 0V32z`,i===1?C:T)+P(`M${x+42} 38v63q12-2 22-7V32z`,i===1?'#d95f40':D)+`<ellipse cx="${x+32}" cy="32" rx="32" ry="10" fill="${i===1?'#ffd3a8':'#7fb0a8'}"/>`+P(`M${x} 54q32 16 64 0M${x} 74q32 16 64 0`,'none',`stroke="${K}" stroke-width="3"`)}).join('')],
+['Delivery','Azure DevOps',['Led the CI/CD transformation, automating build, test, security scan and deployment.'],
+ R(28,80,356,12,I)+[0,1,2,3,4,5,6,7].map(i=>`<circle cx="${44+i*46}" cy="96" r="7" fill="${I}"/>`).join('')+[0,1,2,3].map(i=>R(46+i*90,56,28,24,i===3?C:'#ffc983')+R(46+i*90,65,28,5,K)+P(`M${88+i*90} 80V28h34v52h-7V36h-20v44z`,T)+`<circle cx="${105+i*90}" cy="28" r="6" fill="${C}"/>`).join('')],
+['Team','Leadership',['Set coding standards and ran architecture reviews to raise code quality and scalability.','Led design discussions with product owners and stakeholders, turning business needs into technical solutions.','Mentored junior engineers and cut mean time to resolution by 35% through production monitoring and root cause analysis.'],
+ R(40,16,120,58,I)+R(46,22,108,46,'#fff')+P('M58 56l20-18 18 10 40-20','none',`stroke="${C}" stroke-width="5" stroke-linecap="round"`)+man(180,102,C)+man(236,84,T)+man(286,84,'#d95f40')+man(336,84,D)+R(212,78,150,8,I)+R(228,86,7,18,I)+R(340,86,7,18,I)]];
+let b=P('M60 640l420 0 70 34H130z','var(--shade)')+R(40,60,460,584,D)+R(500,72,26,572,I)+R(28,48,484,16,I)+R(90,10,60,40,T)+R(130,10,20,40,D)+R(300,-30,6,80,I)+`<circle cx="303" cy="-32" r="7" fill="#fff"/>`+R(440,74,46,556,I)+R(462,74,2,556,T);
+fl.forEach((q,i)=>{b+=`<g class="fl" data-f="${i}" transform="translate(28 ${74+i*112})"><rect class="bg" x="22" width="380" height="104"/><g class="in">${q[3]}</g></g>`});
+b+=`<g id="lift">${R(443,0,40,60,K)+R(462,0,2,60,'#e58a6c')+R(443,-6,40,6,C)}</g>`+R(20,640,520,8,I);
+$('tower').innerHTML=b;
+$('floors').innerHTML=fl.map((q,i)=>`<button id="f${i}" aria-controls="u${i}">${q[0]}<span>${q[1]}</span></button><ul id="u${i}">${q[2].map(t=>`<li>${t}</li>`).join('')}</ul>`).join('');
+const floor=i=>{fl.forEach((_,k)=>{$('f'+k).setAttribute('aria-expanded',k===i);$('u'+k).hidden=k!==i});document.querySelectorAll('.fl').forEach((g,k)=>g.classList.toggle('on',k===i));$('lift').style.transform=`translateY(${116+i*112}px)`};
+fl.forEach((_,i)=>$('f'+i).onclick=()=>floor(i));$('tower').onclick=e=>{const g=e.target.closest('.fl');if(g)floor(+g.dataset.f)};floor(0);
+/* race: the new version finishes, the old one is still on the road */
+const races=[[30,'less stored procedure execution time','Sony Music'],[25,'less page load time','Deloitte'],[35,'less time to resolve incidents','Deloitte']];
+const cab=(a,c)=>`<svg viewBox="0 0 136 62" aria-hidden="true">${P('M4 46V32q2-8 14-9l12-2q12-17 26-17h26q14 0 26 18 20 2 25 9v15z',a)+P('M4 40h129v6H4z',c)+P('M38 21q9-11 19-11h7v12zM70 10h12q10 1 17 12H70z',I)+R(56,-1,22,6,K)+[32,104].map(x=>`<circle cx="${x}" cy="47" r="12" fill="#030f15"/><circle cx="${x}" cy="47" r="5" fill="#fff"/>`).join('')+`<circle cx="129" cy="33" r="4" fill="#fff"/>`}</svg>`;
+$('la').innerHTML+=cab(C,'#d95f40');$('lb').innerHTML+=cab('#7fb0a8','#549596');
+$('pick').innerHTML=races.map((q,i)=>`<button id="r${i}"><strong>${q[0]}%</strong><span>${q[1]}, ${q[2]}</span></button>`).join('');
+let cur=0,raf=0;const put=(a,z)=>{$('la').style.setProperty('--p',a);$('lb').style.setProperty('--p',z)};
+const end=()=>{const c=1-races[cur][0]/100;put(1,c)};
+const race=run=>{cancelAnimationFrame(raf);races.forEach((_,k)=>$('r'+k).setAttribute('aria-pressed',k===cur));if(!run||still)return end();
+ const c=1-races[cur][0]/100,t0=performance.now();const st=t=>{const p=Math.min(1,Math.max(0,(t-t0)/2600));put(p,p*c);p<1?raf=requestAnimationFrame(st):end()};raf=requestAnimationFrame(st)};
+races.forEach((_,i)=>$('r'+i).onclick=()=>{cur=i;race(1)});$('run').onclick=()=>race(1);race(0);
+/* skills board */
+const sk=[['Languages and frameworks','C#','.NET Core (.NET 10)','ASP.NET Web API','Angular 20','T-SQL'],['Front end','Angular','TypeScript','Responsive UI design','REST API integration'],['Back end','.NET Core','Middleware development','Microservices architecture'],['Databases','SQL Server 2022','Sybase ASE 16','Oracle 19c'],['Cloud and DevOps','Azure DevOps','CI/CD pipelines','Git'],['Tools','Visual Studio 2022','VS Code','SSMS 22','Postman','Swagger','JIRA'],['Methods','Agile (Scrum)','Code reviews','Unit testing','Integration testing']];
+$('board').innerHTML=sk.map(([h,...a])=>`<div><h3>${h}</h3><p>${a.map(t=>`<span>${t}</span>`).join('')}</p></div>`).join('');
+const tiles=[...document.querySelectorAll('.board span')],words=tiles.map(t=>t.textContent);let ft=0;
+const flip=()=>{if(still)return;clearInterval(ft);tiles.forEach(t=>t.style.width||(t.style.width=t.offsetWidth+1+'px',t.style.whiteSpace='nowrap',t.style.overflow='hidden'));let n=0;const A='ABCDEFGHKLMNPRSTUVXYZ0123456789';
+ ft=setInterval(()=>{n++;let left=0;tiles.forEach((t,i)=>{const k=n-i*.7;if(k>14||k<0&&n<2)t.textContent=words[i];else if(k<=14){left=1;if(k>=0)t.textContent=[...words[i]].map((c,j)=>j<k*words[i].length/14||c===' '?c:A[Math.random()*A.length|0]).join('')}});if(!left){clearInterval(ft);tiles.forEach((t,i)=>{t.textContent=words[i];t.removeAttribute('style')})}},45)};
+$('flip').onclick=flip;
+const once=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){once.unobserve(e.target);e.target.id==='board'?flip():race(1)}}),{threshold:.4});once.observe($('board'));once.observe(document.querySelector('.road'));
+/* resume viewer */
+document.querySelectorAll('[data-cv]').forEach(b=>b.onclick=()=>{$('cv').showModal();document.querySelector('.pages').scrollTop=0});
+$('shut').onclick=()=>$('cv').close();$('cv').onclick=e=>{if(e.target===$('cv'))$('cv').close()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('karan.v2810@gmail.com');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address to copy'}setTimeout(()=>$('copy').textContent='Copy email',2500)};
+/* the page follows the visitor's clock */
+const root=document.documentElement,clock=()=>{const d=new Date;return d.getHours()+d.getMinutes()/60};
+const time=()=>{const h=clock(),night=h<5.5||h>=19.25,sky=night?'night':h<9.5||h>=16.5?'warm':'day';root.dataset.sky=sky;root.style.colorScheme=night?'dark':'light';
+ const b=$('L1').getBoundingClientRect(),A=Math.min(520,b.width/(Math.max(b.height/560,b.width/2400)||1)/2-120),a=(h-5.5)/13.75,m=((h<12?h+24:h)-19.25)/10.25,on=(q,t,y0,y)=>{const x=720-A+2*A*t;$(q).style.transform=`translate(${x}px,${y0-y*Math.sin(Math.PI*t)}px)`;return x};
+ const sx=on('sunp',Math.min(1,Math.max(0,a)),410,270),mx=on('moonp',Math.min(1,Math.max(0,m)),330,220);
+ $('sunp').style.opacity=night?0:1;$('moonp').style.opacity=night?1:0;$('glint').style.transform=`translate(${night?mx:sx}px,0)`;$('glint').style.opacity=night?.55:1;};
+time();setInterval(time,30000);addEventListener('resize',time);document.addEventListener('visibilitychange',()=>document.hidden||time());
+/* depth on scroll and pointer; pause what is out of view */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));document.querySelectorAll('.hero,.bld,footer').forEach(e=>io.observe(e));
+if(!still){let mx=0,q=0;const mv=()=>{q=0;const y=Math.min(scrollY,1100);if(y>1050)return;$('L0').style.transform=`translate3d(${mx*-6}px,${y*.32}px,0)`;$('L1').style.transform=`translate3d(${mx*-14}px,${y*.12}px,0)`;$('L2').style.transform=`translate3d(${mx*-34}px,0,0)`};
+ const ask=()=>{q||=requestAnimationFrame(mv)};addEventListener('scroll',ask,{passive:true});$('top').addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;ask()}})}
+}</script>
+</body></html>
